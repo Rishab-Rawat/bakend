@@ -1,4 +1,4 @@
-# TaskFlow Backend
+# TaskFlow Backend project
 
 A REST API for team-based task tracking, built with Java 21, Spring Boot, Spring Security, JWT, Spring Data JPA and MySQL.
 
